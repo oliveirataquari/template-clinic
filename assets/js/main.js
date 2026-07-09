@@ -181,7 +181,6 @@
       }
     });
   }
-
   window.addEventListener("load", initSwiper);
 
   /**
